@@ -1,0 +1,19 @@
+Amara's bakery: risk register,,,,,,,,,,,,,,,
+Fill the blue cells. Grey headers calculate by themselves. Rows R01 and R02 are worked examples.,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Who and what,,,Before controls,,,,,,Controls and after,,,,Decision and checks,,
+,,,,,,,,,,,,,,,
+Risk ID,"Risk statement (Because of ..., ... could happen, leading to ...)",Owner,Events per year,Loss: minimum,Loss: most likely,Loss: maximum,Loss per event (calculated),Annual loss before controls (calculated),Controls in place,Frequency cut by controls,Impact cut by controls,Annual loss after controls (calculated),Appetite status (calculated),Treatment decision,Input check (calculated)
+R01,"Because staff use weak passwords, an attacker could guess one and get into the online shop admin, leading to stolen customer details, changed orders and a messy clean-up.",Amara,0.5,800,"4,000","30,000","7,800","3,900",MFA switched on for the shop admin and email.,60%,0%,"1,560",Green: within appetite,Mitigate,OK
+R02,"Because the shop host has no backup plan, an outage on a busy Saturday could stop online orders, leading to lost sales and annoyed regulars.",Amara,1.5,300,"1,500","6,000","2,050","3,075",None yet.,0%,0%,"3,075",Amber: above appetite,Mitigate,OK
+R03,,,,,,,,,,,,,,,
+R04,,,,,,,,,,,,,,,
+R05,,,,,,,,,,,,,,,
+R06,,,,,,,,,,,,,,,
+R07,,,,,,,,,,,,,,,
+R08,,,,,,,,,,,,,,,
+R09,,,,,,,,,,,,,,,
+R10,,,,,,,,,,,,,,,
+R11,,,,,,,,,,,,,,,
+R12,,,,,,,,,,,,,,,

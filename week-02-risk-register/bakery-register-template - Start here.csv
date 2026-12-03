@@ -1,0 +1,20 @@
+,Amara's bakery: risk register (template),
+,"GRC Sage, Week 2. Every figure is made up and exists for teaching.",
+,,
+,How to use it,
+,1. Read the bakery facts,Open amara-bakery-context.md in the repo. It has the numbers you need to estimate losses.
+,2. Look at the worked rows,Rows R01 and R02 in the Register sheet are done for you (grey rows). Leave them in. Study how each blue cell was filled in.
+,3. Add your own risks,Fill the blue cells in rows R03 onward. The grey-headed columns calculate by themselves.
+,4. Read the colours,"Column N turns Green, Amber or Red by comparing your result with Amara's appetite and tolerance (sheet Assumptions)."
+,5. Check the check column,Column P must say OK on every risk you fill in.
+,What the colours mean,
+,Blue text,You type this.
+,Black text,This calculates itself. Do not type over it.
+,Yellow cells,Key assumptions. Change them only if your teacher says so.
+,The formulas in plain words,
+,Loss per event (H),(minimum + 4 x most likely + maximum) / 6. It leans on your most likely number but still respects the bad case.
+,Annual loss before controls (I),"Events per year x loss per event. It is the average cost per year, like a budget line."
+,Annual loss after controls (M),"Events per year x (1 - frequency cut) x loss per event x (1 - impact cut). Controls can make bad things happen less often, hurt less, or both."
+,Appetite status (N),Green: at or below appetite. Amber: above appetite but at or below tolerance. Red: above tolerance.
+,The 90% rule for ranges,Pick a minimum and a maximum so you are 90% sure the real loss will land between them. Too narrow means you are overconfident.
+,Currency,The template has no currency symbol. It uses euros by default. Use your own currency if you like and keep it the same all the way through.

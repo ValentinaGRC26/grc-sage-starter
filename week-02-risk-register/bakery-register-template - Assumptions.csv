@@ -1,0 +1,10 @@
+Amara's appetite and tolerance,,
+,,
+Item,Value,Why this number
+Currency,EUR,Label only. Use your own currency if you like.
+Annual sales,"260,000","Everything the bakery takes in a year, shop plus online."
+"Risk appetite (per risk, per year)","2,500",About 1% of sales. The amount of expected yearly loss on ONE risk Amara can carry without extra action.
+"Risk tolerance (per risk, per year)","8,000","About 3% of sales. The hard ceiling for ONE risk. Above this, Amara acts now."
+,,
+Appetite as % of sales,1.0%,
+Tolerance as % of sales,3.1%,
